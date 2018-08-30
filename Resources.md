@@ -17,9 +17,10 @@ Most (if not all) computing by our group at SLAC is for machine learning researc
 You can access above machines via ssh with your unix user name. All machines have **singularity** installed, and you can deploy your container image to enjoy your computing! If you need a help on singularity, [see here](https://github.com/DeepLearnPhysics/playground-singularity).
 
 ## Login/Submission servers
+A generic gateway for all SLAC users is centos7.slac.stanford.edu (as far as I know). This is also a server from which you can issue LSF commands to monitor/submit your batch jobs.
 
-## LSF batch system
-LSF batch system is a (pretty crappy) IBM job scheduler system. You can submit your jobs from cent7d.slac.stanford.edu node to which you can ssh from your local machine. 
+## LSF batch resource
+LSF batch system is a (pretty crappy) IBM job scheduler system, and it makes many server machines available to your computing. How to use it is detailed in [here](https://github.com/NuSLAC/ComputingCookbook/wiki/Resources).
 
 ## Bullet cluster
 I have no freaking idea. Leon can maybe help us...
