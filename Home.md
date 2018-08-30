@@ -5,9 +5,9 @@ This wiki is for the short/long baseline accelerator neutrino group! We apologiz
 You can find the following info on this wiki.
 * [Computing account at SLAC](Computing-accounts)
     * What are they? How to get them? 
-* Computing resource summary
+* [Computing resource summary](Resources)
     * This covers both neutrino dedicated and shared ones
-* LSF batch job scheduler
+* [LSF batch job scheduler](LSF-Batch-System)
     * Do not submit jobs to download torrents (because you can).
 
 Experienced members of SLAC neutrino group should actively participate to add more descriptions.
