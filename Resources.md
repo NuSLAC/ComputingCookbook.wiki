@@ -13,6 +13,7 @@ Most (if not all) computing by our group at SLAC is for machine learning researc
     * Identical to nu-gpu01
 * **hep-gpu01.slac.stanford.edu**
     * x10 NVIDIA GTX 1080Ti (11GB) GPUs, 3.5TB SSD space under /scratch, 20TB GPFS mount point under /gpfs/slac/staas/fs1/g/neutrino
+
 You can access above machines via ssh with your unix user name. All machines have **singularity** installed, and you can deploy your container image to enjoy your computing! If you need a help on singularity, [see here](https://github.com/DeepLearnPhysics/playground-singularity).
 
 ## Login/Submission servers
