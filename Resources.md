@@ -7,13 +7,14 @@ There are CPU and GPU resources at SLAC, which you can access with your unix acc
 
 ## Dedicated neutrino servers
 Most (if not all) computing by our group at SLAC is for machine learning research using GPUs. We have 2 dedicated servers and 1 shared server.
-* nu-gpu01.slac.stanford.edu
+* **nu-gpu01.slac.stanford.edu**
     * x4 NVIDIA GV100 (32GB) GPUs, 3.5TB SSD space under /scratch, 20TB GPFS mount point under /gpfs/slac/staas/fs1/g/neutrino
-* nu-gpu02.slac.stanford.edu
+* **nu-gpu02.slac.stanford.edu**
     * Identical to nu-gpu01
-* hep-gpu01.slac.stanford.edu
+* **hep-gpu01.slac.stanford.edu**
     * x10 NVIDIA GTX 1080Ti (11GB) GPUs, 3.5TB SSD space under /scratch, 20TB GPFS mount point under /gpfs/slac/staas/fs1/g/neutrino
-You can access above machines via ssh with your unix user name.
+You can access above machines via ssh with your unix user name. All machines have **singularity** installed, and you can deploy your container image to enjoy your computing! If you need a help on singularity, [see here](https://github.com/DeepLearnPhysics/playground_singularity).
+
 ## Login/Submission servers
 
 ## LSF batch system
