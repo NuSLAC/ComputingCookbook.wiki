@@ -1,2 +1,16 @@
 # SLAC Neutrino Group Computing
 
+This wiki is for the short/long baseline accelerator neutrino group! We apologize for calling ourselves neutrino group while there is also EXO group at SLAC, definitely a neutrino experiment, who probably publish more papers than we do. Since this wiki starts with an apology, you guessed it right: I am Japanese.
+
+You can find the following info on this wiki.
+* Computing account at SLAC
+    * What are they? How to get them? 
+* Computing resource summary
+    * This covers both neutrino dedicated and shared ones
+* LSF batch job scheduler
+    * Do not submit jobs to download torrents (because you can).
+
+Experienced members of SLAC neutrino group should actively participate to add more descriptions.
+Yes, I am talking to you, Tracy.
+
+None of above addresses your issue/question? You can try to harass [kazu](https://github.com/drinkingkazu).
