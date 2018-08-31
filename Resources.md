@@ -18,7 +18,7 @@ Most (if not all) computing by our group at SLAC is for machine learning researc
     * Store files with _very_ frequent access under `/scratch` (e.g. train data set), and others under `/gpfs` (e.g. network weights)
     * x5 GPUs belong to ATLAS group. Have not yet established a gentleman/lady's policy of sharing.
 
-You can access above machines via ssh with your unix user name. All machines have **singularity** installed, and you can deploy your container image to enjoy your computing! If you need a help on singularity, [see here](https://github.com/DeepLearnPhysics/playground-singularity).
+You can access above machines via ssh with your unix user name. All machines have **singularity** installed, and you can deploy your container image to enjoy your computing! If you need a help on singularity, [see here](https://github.com/DeepLearnPhysics/playground-singularity/wiki).
 
 ### Permission issues (do this first!)
 AFAIK, when you log into an interactive node with slac.stanford.edu domains, you have to run `kinit` and `aklog` (in respective order) to be able to actually execute your **write** permission in your AFS space which includes your `$HOME` directory. To be extra clear, without those commands, even if you have a write permission to a file or a directory, you cannot execute your permission. **This becomes a problem when you use a GPU** because some part of CUDA requires you to have write permission in your `$HOME` directory.
