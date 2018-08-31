@@ -6,7 +6,7 @@ There are CPU and GPU resources at SLAC, which you can access with your unix acc
 * Bullet cluster ... a small scale HPC system with distributed filesystem.
 
 ## Dedicated neutrino servers
-Most (if not all) computing by our group at SLAC is for machine learning research using GPUs. We have 2 dedicated servers and 1 shared server. You can log into these machines and run interactive jobs.
+Most (if not all) computing by our group at SLAC is for machine learning research using GPUs. We have 2 dedicated servers and 1 shared server. **You can log into these machines directly** (no ssh gateway needed) and run interactive jobs.
 * **nu-gpu01.slac.stanford.edu**
     * x4 NVIDIA GV100 (32GB) GPUs, 3.5TB SSD space under /scratch, 20TB GPFS mount point under /gpfs/slac/staas/fs1/g/neutrino
 * **nu-gpu02.slac.stanford.edu**
