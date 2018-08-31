@@ -8,12 +8,14 @@ There are CPU and GPU resources at SLAC, which you can access with your unix acc
 ## Dedicated neutrino servers
 Most (if not all) computing by our group at SLAC is for machine learning research using GPUs. We have 2 dedicated servers and 1 shared server. **You can log into these machines directly** (no ssh gateway needed) and run interactive jobs.
 * **nu-gpu01.slac.stanford.edu**
-    * x4 NVIDIA GV100 (32GB) GPUs, 3.5TB SSD space under /scratch, 20TB GPFS mount point under /gpfs/slac/staas/fs1/g/neutrino
+    * x4 NVIDIA GV100 (32GB) GPUs, 3.5TB SSD space under `/scratch`, 20TB GPFS mount point under `/gpfs/slac/staas/fs1/g/neutrino`
+    * Store files with _very_ frequent access under `/scratch` (e.g. train data set), and others under `/gpfs` (e.g. network weights)
 * **nu-gpu02.slac.stanford.edu**
     * Identical to nu-gpu01
     * x2 GPUs belong to someone else at SLAC but he never uses it so feel free to use all (till we get yelled at).
 * **hep-gpu01.slac.stanford.edu**
-    * x10 NVIDIA GTX 1080Ti (11GB) GPUs, 3.5TB SSD space under /scratch, 20TB GPFS mount point under  /gpfs/slac/staas/fs1/g/neutrino
+    * x10 NVIDIA GTX 1080Ti (11GB) GPUs, 3.5TB SSD space under `/scratch`, 20TB GPFS mount point under  `/gpfs/slac/staas/fs1/g/neutrino`
+    * Store files with _very_ frequent access under `/scratch` (e.g. train data set), and others under `/gpfs` (e.g. network weights)
     * x5 GPUs belong to ATLAS group. Have not yet established a gentleman/lady's policy of sharing.
 
 You can access above machines via ssh with your unix user name. All machines have **singularity** installed, and you can deploy your container image to enjoy your computing! If you need a help on singularity, [see here](https://github.com/DeepLearnPhysics/playground-singularity).
