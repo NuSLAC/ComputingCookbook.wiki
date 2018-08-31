@@ -18,6 +18,11 @@ Most (if not all) computing by our group at SLAC is for machine learning researc
 
 You can access above machines via ssh with your unix user name. All machines have **singularity** installed, and you can deploy your container image to enjoy your computing! If you need a help on singularity, [see here](https://github.com/DeepLearnPhysics/playground-singularity).
 
+### Permission issues (do this first!)
+AFAIK, when you log into an interactive node with slac.stanford.edu domains, you have to run `kinit` and `aklog` (in respective order) to be able to actually execute your **write** permission in your AFS space which includes your `$HOME` directory. To be extra clear, without those commands, even if you have a write permission to a file or a directory, you cannot execute your permission. **This becomes a problem when you use a GPU** because some part of CUDA requires you to have write permission in your `$HOME` directory.
+
+Your Kerberos credential (what you obtain by executing `kinit`) expires in 24 hours by default. So you either have to extend this time limit or perform `kinit` and `aklog` every 24 hours.
+
 ## Login/Submission servers
 A generic gateway for all SLAC users is centos7.slac.stanford.edu (as far as I know). This is also a server from which you can issue LSF commands to monitor/submit your batch jobs.
 
