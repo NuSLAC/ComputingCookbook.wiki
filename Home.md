@@ -5,9 +5,11 @@ This wiki is for the short/long baseline accelerator neutrino group! We apologiz
 You can find the following info on this wiki after info is filled.
 * [Computing account at SLAC](1.-Computing-accounts)
     * What are they? How to get them? What should you do first after getting accounts?
-* [Computing resource summary](2.-Resources)
+* [Making "I want X" request] (X = computing related)
+    * How can I get my own laptop? a server? disk space for storage? network bandwidth to parallel download 100 movies? (don't)
+* [Computing resource summary](3.-Resources)
     * This covers both neutrino dedicated and shared ones
-* [LSF batch job scheduler](3.-LSF-batch-system)
+* [LSF batch job scheduler](4.-LSF-batch-system)
     * Do not submit jobs to download torrents (because you can).
 
 Experienced members of SLAC neutrino group should actively participate to add more descriptions.
