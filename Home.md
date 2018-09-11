@@ -5,7 +5,7 @@ This wiki is for the short/long baseline accelerator neutrino group! We apologiz
 You can find the following info on this wiki after info is filled.
 * [Computing account at SLAC](1.-Computing-accounts)
     * What are they? How to get them? What should you do first after getting accounts?
-* [Making "I want X" request] (X = computing related)
+* [Making "I want X" request](2.-Request-"I-want-X") (X = computing related)
     * How can I get my own laptop? a server? disk space for storage? network bandwidth to parallel download 100 movies? (don't)
 * [Computing resource summary](3.-Resources)
     * This covers both neutrino dedicated and shared ones
