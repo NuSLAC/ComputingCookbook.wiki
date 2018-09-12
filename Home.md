@@ -11,6 +11,8 @@ You can find the following info on this wiki after info is filled.
     * This covers both neutrino dedicated and shared ones
 * [**LSF batch job scheduler**](4.-LSF-batch-system)
     * Do not submit jobs to download torrents (because you can).
+* [**Building/Owning a Desktop**](5.-Building-Owning-a-Desktop)
+    * Still under construction. Your help/experience needed!
 
 Experienced members of SLAC neutrino group should actively participate to add more descriptions.
 Yes, I am talking to you, Tracy.
