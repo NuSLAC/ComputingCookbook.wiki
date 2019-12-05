@@ -11,7 +11,7 @@ You can find the following info on this wiki after info is filled.
     * This covers both neutrino dedicated and shared ones
 * [**LSF batch job scheduler**](4.-LSF-batch-system)
     * Do not submit jobs to download torrents (because you can).
-* [**Singularity containers for ML group work**](5.-Singularity-containers)
+* [**Singularity containers for ML group work**](5.-Software-containers)
     * Or docker, but not your lunch container.
 * [**Building/Owning a Desktop**](6.-Building-Owning-a-Desktop)
     * Still under construction. Your help/experience needed!
