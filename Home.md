@@ -9,13 +9,11 @@ You can find the following info on this wiki after info is filled.
     * How can I get my own laptop? a server? disk space for storage? network bandwidth to parallel download 100 movies? (don't)
 * [**Computing resource summary**](3.-Resources)
     * This covers both neutrino dedicated and shared ones
-* [**LSF batch job scheduler**](4.-LSF-batch-system)
-    * Do not submit jobs to download torrents (because you can).
-* [**Singularity containers for ML group work**](5.-Software-containers)
+* [**Singularity containers for ML group work**](4.-Software-containers)
     * Or docker, but not your lunch container.
-* [**Building/Owning a Desktop**](6.-Building-Owning-a-Desktop)
+* [**Building/Owning a Desktop**](5.-Building-Owning-a-Desktop)
     * Still under construction. Your help/experience needed!
-* [**Instructions to setup and produce ICARUS data**](7.-Instructions-to-setup-and-produce-ICARUS-data)
+* [**Instructions to setup and produce ICARUS data**](6.-Instructions-to-setup-and-produce-ICARUS-data)
 
 Experienced members of SLAC neutrino group should actively participate to add more descriptions.
 Yes, I am talking to you, Tracy.
